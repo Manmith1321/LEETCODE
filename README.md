@@ -11,6 +11,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manmith1321/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Manmith1321/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/Manmith1321/LEETCODE/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/Manmith1321/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manmith1321/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manmith1321/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -105,10 +106,12 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Manmith1321/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Manmith1321/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Manmith1321/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Manmith1321/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -117,6 +120,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Manmith1321/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Manmith1321/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manmith1321/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Counting
 |  |
