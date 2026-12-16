@@ -15,6 +15,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manmith1321/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manmith1321/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manmith1321/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Manmith1321/LEETCODE/tree/master/3903-smallest-stable-index-i) |
 ## Stack
@@ -46,6 +47,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Manmith1321/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manmith1321/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Monotonic Stack
 |  |
 | ------- |
