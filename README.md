@@ -16,6 +16,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manmith1321/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manmith1321/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Manmith1321/LEETCODE/tree/master/3903-smallest-stable-index-i) |
 ## Stack
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Manmith1321/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
