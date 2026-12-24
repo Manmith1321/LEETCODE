@@ -89,6 +89,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Manmith1321/LEETCODE/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/Manmith1321/LEETCODE/tree/master/0319-bulb-switcher) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manmith1321/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Manmith1321/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manmith1321/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -165,4 +166,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manmith1321/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Manmith1321/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
