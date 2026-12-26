@@ -19,6 +19,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manmith1321/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Manmith1321/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manmith1321/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Manmith1321/LEETCODE/tree/master/3903-smallest-stable-index-i) |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Manmith1321/LEETCODE/tree/master/0735-asteroid-collision) |
+| [3842-toggle-light-bulbs](https://github.com/Manmith1321/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -69,6 +71,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/Manmith1321/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Manmith1321/LEETCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manmith1321/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Manmith1321/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -157,6 +160,7 @@
 | ------- |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Manmith1321/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manmith1321/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Manmith1321/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
