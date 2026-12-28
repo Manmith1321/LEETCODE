@@ -23,6 +23,7 @@
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Manmith1321/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Manmith1321/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Manmith1321/LEETCODE/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manmith1321/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
@@ -104,6 +105,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Manmith1321/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manmith1321/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Manmith1321/LEETCODE/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manmith1321/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Combinatorics
 |  |
 | ------- |
